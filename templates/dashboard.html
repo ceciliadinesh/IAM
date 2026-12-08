@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container dashboard">
+
+    <div class="logo"></div>
+
+    <h1>Dashboard</h1>
+    <p class="subtitle">Identity Access Management System</p>
+
+    <div class="welcome">
+        <h2>Welcome, {{ username }}!</h2>
+        <p>You have successfully logged in.</p>
+
+        <span class="role">{{ role | upper }}</span>
+    </div>
+
+    <div class="actions">
+
+        {% if role == "admin" %}
+        <a href="/admin" class="btn admin-btn">
+            ⚙️ Open Admin Panel
+        </a>
+        {% else %}
+        <p>You are logged in as a student user.</p>
+        {% endif %}
+
+        <a href="/logout" class="btn logout">
+            Logout
+        </a>
+
+    </div>
+
+    <p class="info">Your session is active and protected.</p>
+
+</div>
+
+</body>
+</html>

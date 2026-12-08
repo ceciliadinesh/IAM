@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container dashboard">
+
+    <div class="admin-icon"></div>
+
+    <h1>Admin Control Panel</h1>
+    <p class="subtitle">Administrator Access Granted</p>
+
+    <div class="welcome">
+        <h2>Welcome, Administrator!</h2>
+        <p>You have successfully accessed the protected admin area.</p>
+
+        <span class="role">ADMINISTRATOR</span>
+    </div>
+
+    <div class="actions">
+
+        <a href="/dashboard" class="btn">
+            ← Back to Dashboard
+        </a>
+
+        <a href="/logout" class="btn logout">
+            Logout
+        </a>
+
+    </div>
+
+    <p class="info">Restricted Area | Authorized Personnel Only</p>
+
+</div>
+
+</body>
+</html>
